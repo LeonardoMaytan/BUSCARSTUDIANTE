@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+
+
+    <section class="contenedor">
+
+        <div class="card">
+            <h2>Buscar Estudiante</h2>
+
+            <input list="listaEstudiantes" id="buscarEstudiante" placeholder="Escriba el nombre">
+
+            <datalist id="listaEstudiantes"></datalist>
+        </div>
+
+        <div class="card">
+            <h2>Datos del Estudiante</h2>
+
+            <input id="dni" readonly placeholder="DNI">
+            <input id="sexo" readonly placeholder="Sexo">
+            <input id="edad" readonly placeholder="Edad">
+            <input id="grado" readonly placeholder="Grado">
+            <input id="seccion" readonly placeholder="Sección">
+        </div>
+
+        <div class="card">
+            <h2>Datos del Padre</h2>
+
+            <input id="padreNombre" readonly placeholder="Nombre">
+            <input id="padreDni" readonly placeholder="DNI">
+            <input id="padreCelular" readonly placeholder="Celular">
+        </div>
+
+        <div class="card">
+            <h2>Datos de la Madre</h2>
+
+            <input id="madreNombre" readonly placeholder="Nombre">
+            <input id="madreDni" readonly placeholder="DNI">
+            <input id="madreCelular" readonly placeholder="Celular">
+        </div>
+
+        <div class="card">
+            <h2>Datos del Apoderado</h2>
+
+            <input id="apoderadoNombre" readonly placeholder="Nombre">
+            <input id="apoderadoParentesco" readonly placeholder="Parentesco">
+            <input id="apoderadoDni" readonly placeholder="DNI">
+            <input id="apoderadoCelular" readonly placeholder="Celular">
+        </div>
+
+    </section>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

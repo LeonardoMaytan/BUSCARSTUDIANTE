@@ -1,0 +1,73 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial, sans-serif;
+    background:#f5f5f5;
+    padding:20px;
+}
+
+.contenedor{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:20px;
+    max-width:1400px;
+    margin:auto;
+}
+
+.card{
+    background:#fff;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0 0 10px rgba(0,0,0,.1);
+}
+
+.card h2{
+    margin-bottom:15px;
+    font-size:1.2rem;
+    text-align:center;
+    color:#333;
+}
+
+.card input{
+    width:100%;
+    padding:10px;
+    margin-bottom:10px;
+    border:1px solid #ccc;
+    border-radius:5px;
+    font-size:14px;
+}
+
+.card input:focus{
+    outline:none;
+    border-color:#007bff;
+    box-shadow:0 0 5px rgba(0,123,255,.3);
+}
+
+/* Móviles */
+@media (max-width:768px){
+
+    body{
+        padding:10px;
+    }
+
+    .contenedor{
+        gap:15px;
+    }
+
+    .card{
+        padding:15px;
+    }
+
+    .card h2{
+        font-size:1rem;
+    }
+
+    .card input{
+        font-size:16px; /* evita zoom automático en iPhone */
+    }
+
+}
